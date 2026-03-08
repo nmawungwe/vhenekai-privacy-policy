@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - VhenekAI</title>
+    <meta name="description" content="Privacy Policy for VhenekAI - Expert-level STEM education on your edge device.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #FAF6F1;
+            --bg-card: #FFFFFF;
+            --text-primary: #1A1A1A;
+            --text-secondary: #6B6B6B;
+            --text-muted: #9A9A9A;
+            --accent: #C26B4A;
+            --accent-hover: #A85A3D;
+            --border: #E8E2DB;
+            --nav-bg: rgba(250, 246, 241, 0.9);
+        }
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            background: var(--nav-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: var(--text-primary);
+        }
+
+        .nav-logo-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .nav-logo-text {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.25rem;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-logo-text span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .nav-btn {
+            background: var(--text-primary);
+            color: var(--bg-primary);
+            padding: 0.55rem 1.25rem;
+            border-radius: 6px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .nav-btn:hover {
+            opacity: 0.85;
+        }
+
+        /* Mobile nav toggle */
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .nav-toggle svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--text-primary);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 10rem 2rem 4rem;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            line-height: 1.15;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 520px;
+            margin: 0 auto;
+        }
+
+        /* Content */
+        .content {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 0 2rem 6rem;
+        }
+
+        .content-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 3rem;
+        }
+
+        .last-updated {
+            display: inline-block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            padding: 0.35rem 0.85rem;
+            background: var(--bg-primary);
+            border-radius: 20px;
+            border: 1px solid var(--border);
+        }
+
+        .section {
+            margin-bottom: 2.5rem;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
+        .section h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+            letter-spacing: -0.01em;
+        }
+
+        .section h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            margin-top: 1.5rem;
+            color: var(--text-primary);
+        }
+
+        .section p {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.75rem;
+        }
+
+        .section ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 0.75rem;
+        }
+
+        .section ul li {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            padding-left: 1.5rem;
+            position: relative;
+            margin-bottom: 0.4rem;
+        }
+
+        .section ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.55rem;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+
+        .highlight-box {
+            background: var(--bg-primary);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem;
+            margin: 1.25rem 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .divider {
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 2.5rem 0;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .footer-logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.1rem;
+            color: var(--text-primary);
+        }
+
+        .footer-logo span {
+            color: var(--accent);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+
+        .footer-copy {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: var(--nav-bg);
+                backdrop-filter: blur(12px);
+                flex-direction: column;
+                padding: 1.5rem 2rem;
+                gap: 1.25rem;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-toggle {
+                display: block;
+            }
+
+            .hero {
+                padding: 8rem 1.5rem 3rem;
+            }
+
+            .content {
+                padding: 0 1rem 4rem;
+            }
+
+            .content-card {
+                padding: 2rem 1.5rem;
+            }
+
+            .footer-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-inner">
+            <a href="https://vhenekai.org/" class="nav-logo">
+                <img src="https://vhenekai.org/favicon.ico" alt="VhenekAI" class="nav-logo-icon" onerror="this.style.display='none'">
+                <div class="nav-logo-text">Vhenek<span>AI</span></div>
+            </a>
+            <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')" aria-label="Toggle menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <line x1="3" y1="12" x2="21" y2="12"/>
+                    <line x1="3" y1="18" x2="21" y2="18"/>
+                </svg>
+            </button>
+            <ul class="nav-links">
+                <li><a href="https://vhenekai.org/#mission">Mission</a></li>
+                <li><a href="https://vhenekai.org/#features">Features</a></li>
+                <li><a href="https://vhenekai.org/#app">The App</a></li>
+                <li><a href="https://vhenekai.org/" class="nav-btn">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Privacy <span>Policy</span></h1>
+        <p>Your privacy matters. VhenekAI is designed from the ground up to keep your data on your device.</p>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <div class="content-card">
+            <div class="last-updated">Last updated: March 8, 2026</div>
+
+            <div class="section">
+                <h2>Introduction</h2>
+                <p>VhenekAI Technologies ("we", "our", or "us") operates the VhenekAI mobile application (the "App"). This Privacy Policy explains how we handle information when you use our App.</p>
+                <div class="highlight-box">
+                    <p>VhenekAI is an offline-first application. We do not collect, transmit, or store your personal data on any external server. All data remains on your device.</p>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Information We Do Not Collect</h2>
+                <p>VhenekAI is designed to function entirely on your device without requiring an internet connection. We want to be explicit about what we do <strong>not</strong> do:</p>
+                <ul>
+                    <li>We do not collect personal information (name, email, phone number, etc.)</li>
+                    <li>We do not collect usage analytics or telemetry data</li>
+                    <li>We do not use cookies or tracking technologies</li>
+                    <li>We do not transmit any data to external servers</li>
+                    <li>We do not integrate third-party advertising or analytics services</li>
+                    <li>We do not create user accounts or require registration</li>
+                    <li>We do not access your contacts, location, or other sensitive device data</li>
+                </ul>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Data Stored Locally on Your Device</h2>
+                <p>To provide a personalised learning experience, the App stores the following data locally on your device using standard Android storage (SharedPreferences):</p>
+
+                <h3>Learning Progress</h3>
+                <ul>
+                    <li>Curriculum progress for each subject (Mathematics, Physics, Chemistry)</li>
+                    <li>Quiz scores and statistics</li>
+                    <li>Exam results and performance analytics</li>
+                    <li>Learning streak data</li>
+                </ul>
+
+                <h3>App Preferences</h3>
+                <ul>
+                    <li>Last selected subject</li>
+                    <li>AI model file path (if a local model is loaded)</li>
+                    <li>Custom system prompt settings</li>
+                </ul>
+
+                <h3>Chat History</h3>
+                <ul>
+                    <li>Conversations with the AI tutor are stored in memory only and are automatically cleared when you close the App. Chat history is never written to persistent storage.</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <p>All locally stored data is deleted when you uninstall the App. You can also clear this data at any time through your device's Settings > Apps > VhenekAI > Clear Data.</p>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Device Permissions</h2>
+                <p>The App requests the following permissions, each for a specific and limited purpose:</p>
+
+                <h3>Storage Access</h3>
+                <p>Used solely to allow you to select and load GGUF-format AI model files from your device storage. We do not read, scan, or access any other files on your device.</p>
+
+                <h3>Camera (Optional)</h3>
+                <p>Used only when you choose to capture an image of a math or science problem for OCR (optical character recognition) processing. Camera access is optional and the App functions fully without it. Image processing is performed entirely on your device using Google ML Kit's offline text recognition — no images are sent to any server.</p>
+
+                <h3>Foreground Service</h3>
+                <p>Required by Android to run the AI model inference in the background without being terminated by the system. This ensures uninterrupted responses while you use the App.</p>
+
+                <h3>Notifications</h3>
+                <p>Used to display progress notifications related to model loading. You can disable notifications at any time through your device settings.</p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>AI Model Processing</h2>
+                <p>VhenekAI runs large language models (LLMs) entirely on your device. This means:</p>
+                <ul>
+                    <li>Your questions and conversations are processed locally — they never leave your device</li>
+                    <li>AI model files are loaded from your device's storage, not downloaded from our servers</li>
+                    <li>No internet connection is required for AI functionality</li>
+                    <li>We have no access to your conversations or learning interactions</li>
+                </ul>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Third-Party Services</h2>
+                <p>The App uses the following third-party components, all of which operate offline on your device:</p>
+                <ul>
+                    <li><strong>Google ML Kit (Text Recognition)</strong> — Processes camera images on-device for OCR. No data is sent to Google's servers. See <a href="https://developers.google.com/ml-kit/terms" style="color: var(--accent);">Google ML Kit Terms</a>.</li>
+                    <li><strong>llama.cpp (via llama_flutter_android)</strong> — Runs AI model inference locally on your device. No network communication occurs.</li>
+                </ul>
+                <p>We do not integrate any third-party analytics, advertising, crash reporting, or data collection services.</p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Children's Privacy</h2>
+                <p>VhenekAI is an educational application designed for secondary school students. The App does not collect any personal information from any user, including children under the age of 13. Since no data is collected or transmitted, the App complies with the Children's Online Privacy Protection Act (COPPA) and similar regulations.</p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Data Security</h2>
+                <p>Because all data is stored locally on your device and no information is transmitted over the internet, the security of your data is managed by your device's built-in security features (screen lock, encryption, etc.). We recommend keeping your device's operating system up to date to benefit from the latest security protections.</p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Changes to This Policy</h2>
+                <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date. If we make significant changes to how we handle user data, we will notify users through the App or on our website.</p>
+            </div>
+
+            <hr class="divider">
+
+            <div class="section">
+                <h2>Contact Us</h2>
+                <p>If you have any questions or concerns about this Privacy Policy or the App's data practices, please contact us:</p>
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:privacy@vhenekai.org" style="color: var(--accent);">privacy@vhenekai.org</a></li>
+                    <li><strong>Website:</strong> <a href="https://vhenekai.org" style="color: var(--accent);">vhenekai.org</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">Vhenek<span>AI</span></div>
+            <ul class="footer-links">
+                <li><a href="https://vhenekai.org/">Home</a></li>
+                <li><a href="https://vhenekai.org/#mission">Mission</a></li>
+                <li><a href="https://vhenekai.org/#features">Features</a></li>
+                <li><a href="https://vhenekai.org/#app">The App</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+            <div class="footer-copy">&copy; 2026 VhenekAI Technologies. All rights reserved.</div>
+        </div>
+    </footer>
+
+</body>
+</html>
